@@ -11,7 +11,7 @@ public class MaterialBatchViewController
     @javafx.fxml.FXML
     private TextField materialTypeTF;
     @javafx.fxml.FXML
-    private ComboBox batchStatusCB;
+    private ComboBox<String> batchStatusCB;
     @javafx.fxml.FXML
     private TextField receivedQuantityTF;
 

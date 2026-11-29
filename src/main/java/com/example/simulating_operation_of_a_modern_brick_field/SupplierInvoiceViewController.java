@@ -10,7 +10,7 @@ public class SupplierInvoiceViewController
     @javafx.fxml.FXML
     private DatePicker invoiceDateDP;
     @javafx.fxml.FXML
-    private ComboBox paymentMethodCB;
+    private ComboBox<String> paymentMethodCB;
     @javafx.fxml.FXML
     private TextField invoiceIdTF;
     @javafx.fxml.FXML

@@ -9,7 +9,7 @@ public class FinishedBrickInspectionViewController
     @javafx.fxml.FXML
     private TextField inspectionIdTF;
     @javafx.fxml.FXML
-    private ComboBox brickGradeCB;
+    private ComboBox<String> brickGradeCB;
     @javafx.fxml.FXML
     private TextField sampleSizeTF;
     @javafx.fxml.FXML

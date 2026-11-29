@@ -14,7 +14,7 @@ public class QuotationViewController
     @javafx.fxml.FXML
     private DatePicker validityDateDP;
     @javafx.fxml.FXML
-    private ComboBox supplierCB;
+    private ComboBox<String> supplierCB;
 
     @javafx.fxml.FXML
     public void initialize() {

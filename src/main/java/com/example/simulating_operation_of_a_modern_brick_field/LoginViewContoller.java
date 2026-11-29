@@ -14,7 +14,7 @@ public class LoginViewContoller
     @javafx.fxml.FXML
     private Label messageLabel;
     @javafx.fxml.FXML
-    private ComboBox userTypeCB;
+    private ComboBox<String> userTypeCB;
 
     @javafx.fxml.FXML
     public void initialize() {

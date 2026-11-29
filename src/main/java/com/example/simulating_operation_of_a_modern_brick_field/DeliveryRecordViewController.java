@@ -11,7 +11,7 @@ public class DeliveryRecordViewController
     @javafx.fxml.FXML
     private DatePicker deliveryDateDP;
     @javafx.fxml.FXML
-    private ComboBox deliveryStatusCB;
+    private ComboBox<String> deliveryStatusCB;
     @javafx.fxml.FXML
     private TextField deliveredQuantityTF;
 
