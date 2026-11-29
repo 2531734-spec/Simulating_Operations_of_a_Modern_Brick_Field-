@@ -1,0 +1,64 @@
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.AnchorPane?>
+
+<AnchorPane xmlns="http://javafx.com/javafx"
+            xmlns:fx="http://javafx.com/fxml"
+            fx:controller="com.example.simulating_operations_of_a_modern_brick_field.mahin.controller.ProductionPerformanceController"
+            prefWidth="650.0" prefHeight="550.0">
+
+    <children>
+
+        <Label text="Production Performance Overview"
+               layoutX="190.0" layoutY="25.0"/>
+
+        <Label text="Start Date:"
+               layoutX="70.0" layoutY="90.0"/>
+        <DatePicker fx:id="startDatePicker"
+                    layoutX="230.0" layoutY="85.0"
+                    prefWidth="300.0"/>
+
+        <Label text="End Date:"
+               layoutX="70.0" layoutY="140.0"/>
+        <DatePicker fx:id="endDatePicker"
+                    layoutX="230.0" layoutY="135.0"
+                    prefWidth="300.0"/>
+
+        <Label text="Production Line:"
+               layoutX="70.0" layoutY="190.0"/>
+        <ComboBox fx:id="productionLineComboBox"
+                  layoutX="230.0" layoutY="185.0"
+                  prefWidth="300.0"/>
+
+        <Button text="View Performance"
+                onAction="#viewPerformance"
+                layoutX="250.0" layoutY="240.0"
+                prefWidth="170.0"/>
+
+        <Label text="Planned Bricks:"
+               layoutX="70.0" layoutY="310.0"/>
+        <Label fx:id="plannedBricksLabel"
+               text="Not calculated"
+               layoutX="230.0" layoutY="310.0"/>
+
+        <Label text="Actual Bricks:"
+               layoutX="70.0" layoutY="350.0"/>
+        <Label fx:id="actualBricksLabel"
+               text="Not calculated"
+               layoutX="230.0" layoutY="350.0"/>
+
+        <Label text="Defective Bricks:"
+               layoutX="70.0" layoutY="390.0"/>
+        <Label fx:id="defectiveBricksLabel"
+               text="Not calculated"
+               layoutX="230.0" layoutY="390.0"/>
+
+        <Label text="Performance Summary:"
+               layoutX="70.0" layoutY="440.0"/>
+        <TextArea fx:id="summaryArea"
+                  layoutX="230.0" layoutY="435.0"
+                  prefWidth="300.0" prefHeight="70.0"
+                  editable="false"
+                  wrapText="true"/>
+
+    </children>
+</AnchorPane>

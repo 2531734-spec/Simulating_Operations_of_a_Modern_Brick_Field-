@@ -1,0 +1,52 @@
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.AnchorPane?>
+
+<AnchorPane xmlns="http://javafx.com/javafx"
+            xmlns:fx="http://javafx.com/fxml"
+            fx:controller="com.example.simulating_operations_of_a_modern_brick_field.mahin.controller.ShiftAssignmentController"
+            prefWidth="600.0" prefHeight="450.0">
+
+    <children>
+
+        <Label text="Create Shift Assignment"
+               layoutX="190.0" layoutY="25.0"/>
+
+        <Label text="Assignment ID:"
+               layoutX="70.0" layoutY="90.0"/>
+        <TextField fx:id="assignmentIdField"
+                   layoutX="220.0" layoutY="85.0"
+                   prefWidth="280.0"/>
+
+        <Label text="Worker ID:"
+               layoutX="70.0" layoutY="140.0"/>
+        <TextField fx:id="workerIdField"
+                   layoutX="220.0" layoutY="135.0"
+                   prefWidth="280.0"/>
+
+        <Label text="Shift Date:"
+               layoutX="70.0" layoutY="190.0"/>
+        <DatePicker fx:id="shiftDatePicker"
+                    layoutX="220.0" layoutY="185.0"
+                    prefWidth="280.0"/>
+
+        <Label text="Start Time (HH:mm):"
+               layoutX="70.0" layoutY="240.0"/>
+        <TextField fx:id="startTimeField"
+                   promptText="Example: 08:00"
+                   layoutX="220.0" layoutY="235.0"
+                   prefWidth="280.0"/>
+
+        <Label text="End Time (HH:mm):"
+               layoutX="70.0" layoutY="290.0"/>
+        <TextField fx:id="endTimeField"
+                   promptText="Example: 16:00"
+                   layoutX="220.0" layoutY="285.0"
+                   prefWidth="280.0"/>
+
+        <Button text="Create Assignment"
+                onAction="#createShiftAssignment"
+                layoutX="220.0" layoutY="355.0"
+                prefWidth="160.0"/>
+
+    </children>
+</AnchorPane>
