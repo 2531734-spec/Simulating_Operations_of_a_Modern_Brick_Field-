@@ -1,0 +1,58 @@
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.AnchorPane?>
+
+<AnchorPane xmlns="http://javafx.com/javafx"
+            xmlns:fx="http://javafx.com/fxml"
+            fx:controller="com.example.simulating_operations_of_a_modern_brick_field.mahin.controller.AttendanceController"
+            prefWidth="600.0" prefHeight="500.0">
+
+    <children>
+
+        <Label text="Record Worker Attendance"
+               layoutX="190.0" layoutY="25.0"/>
+
+        <Label text="Attendance ID:"
+               layoutX="70.0" layoutY="90.0"/>
+        <TextField fx:id="attendanceIdField"
+                   layoutX="220.0" layoutY="85.0"
+                   prefWidth="280.0"/>
+
+        <Label text="Worker ID:"
+               layoutX="70.0" layoutY="145.0"/>
+        <TextField fx:id="workerIdField"
+                   layoutX="220.0" layoutY="140.0"
+                   prefWidth="280.0"/>
+
+        <Label text="Date:"
+               layoutX="70.0" layoutY="200.0"/>
+        <DatePicker fx:id="datePicker"
+                    layoutX="220.0" layoutY="195.0"
+                    prefWidth="280.0"/>
+
+        <Label text="Check-in Time (HH:mm):"
+               layoutX="70.0" layoutY="255.0"/>
+        <TextField fx:id="checkInTimeField"
+                   promptText="Example: 08:00"
+                   layoutX="220.0" layoutY="250.0"
+                   prefWidth="280.0"/>
+
+        <Label text="Check-out Time (HH:mm):"
+               layoutX="70.0" layoutY="310.0"/>
+        <TextField fx:id="checkOutTimeField"
+                   promptText="Example: 16:00"
+                   layoutX="220.0" layoutY="305.0"
+                   prefWidth="280.0"/>
+
+        <Label text="Attendance Status:"
+               layoutX="70.0" layoutY="365.0"/>
+        <ComboBox fx:id="statusComboBox"
+                  layoutX="220.0" layoutY="360.0"
+                  prefWidth="280.0"/>
+
+        <Button text="Record Attendance"
+                onAction="#recordAttendance"
+                layoutX="220.0" layoutY="420.0"
+                prefWidth="160.0"/>
+
+    </children>
+</AnchorPane>

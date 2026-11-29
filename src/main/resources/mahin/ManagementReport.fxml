@@ -1,0 +1,75 @@
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.AnchorPane?>
+
+<AnchorPane xmlns="http://javafx.com/javafx"
+            xmlns:fx="http://javafx.com/fxml"
+            fx:controller="com.example.simulating_operations_of_a_modern_brick_field.mahin.controller.ManagementReportController"
+            prefWidth="650.0" prefHeight="650.0">
+
+    <children>
+
+        <Label text="Overall Management Report"
+               layoutX="220.0" layoutY="25.0"/>
+
+        <Label text="Report ID:"
+               layoutX="70.0" layoutY="85.0"/>
+        <TextField fx:id="reportIdField"
+                   layoutX="230.0" layoutY="80.0"
+                   prefWidth="300.0"/>
+
+        <Label text="Report Title:"
+               layoutX="70.0" layoutY="135.0"/>
+        <TextField fx:id="reportTitleField"
+                   layoutX="230.0" layoutY="130.0"
+                   prefWidth="300.0"/>
+
+        <Label text="Start Date:"
+               layoutX="70.0" layoutY="185.0"/>
+        <DatePicker fx:id="startDatePicker"
+                    layoutX="230.0" layoutY="180.0"
+                    prefWidth="300.0"/>
+
+        <Label text="End Date:"
+               layoutX="70.0" layoutY="235.0"/>
+        <DatePicker fx:id="endDatePicker"
+                    layoutX="230.0" layoutY="230.0"
+                    prefWidth="300.0"/>
+
+        <Label text="Departments:"
+               layoutX="70.0" layoutY="285.0"/>
+
+        <CheckBox fx:id="laborCheckBox"
+                  text="Labor"
+                  layoutX="230.0" layoutY="285.0"/>
+
+        <CheckBox fx:id="productionCheckBox"
+                  text="Production"
+                  layoutX="230.0" layoutY="320.0"/>
+
+        <CheckBox fx:id="inventoryCheckBox"
+                  text="Inventory"
+                  layoutX="230.0" layoutY="355.0"/>
+
+        <CheckBox fx:id="purchaseCheckBox"
+                  text="Purchase and Materials"
+                  layoutX="230.0" layoutY="390.0"/>
+
+        <CheckBox fx:id="supplyCheckBox"
+                  text="Supply"
+                  layoutX="230.0" layoutY="425.0"/>
+
+        <CheckBox fx:id="salesCheckBox"
+                  text="Sales"
+                  layoutX="230.0" layoutY="460.0"/>
+
+        <CheckBox fx:id="feedbackCheckBox"
+                  text="Client Feedback"
+                  layoutX="230.0" layoutY="495.0"/>
+
+        <Button text="Generate Management Report"
+                onAction="#generateManagementReport"
+                layoutX="225.0" layoutY="550.0"
+                prefWidth="220.0"/>
+
+    </children>
+</AnchorPane>
