@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Text?>
+
+<AnchorPane prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.simulating_operation_of_a_modern_brick_field.">
+   <children>
+      <Text layoutX="221.0" layoutY="27.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Material Inspector Dashboard" />
+      <Button layoutX="46.0" layoutY="71.0" mnemonicParsing="false" onAction="#inspectMaterialQualityOA" text="Inspect Material Quality" />
+      <Button layoutX="274.0" layoutY="71.0" mnemonicParsing="false" onAction="#testRawMaterialSamplesOA" text="Test Raw Material Samples" />
+      <Button layoutX="46.0" layoutY="130.0" mnemonicParsing="false" onAction="#openAcceptRejectBatchOA" text="Accept / Reject Batch" />
+      <Button layoutX="274.0" layoutY="130.0" mnemonicParsing="false" onAction="#reportRejectedMaterialsOA" text="Report Rejected Materials" />
+      <Button layoutX="46.0" layoutY="200.0" mnemonicParsing="false" onAction="#finishedBrickInspectionOA" text="Finished Brick Inspection" />
+      <Button layoutX="274.0" layoutY="200.0" mnemonicParsing="false" onAction="#inspectionReportOA" text="Inspection Report" />
+      <Button layoutX="162.0" layoutY="272.0" mnemonicParsing="false" onAction="#logoutOA" text="Logout" />
+   </children>
+</AnchorPane>

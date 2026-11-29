@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.DatePicker?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Text?>
+
+<AnchorPane prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.simulating_operation_of_a_modern_brick_field.PurchaseOrderViewController ">
+   <children>
+      <Text layoutX="42.0" layoutY="56.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Supplier Name:" />
+      <TextField fx:id="supplierNameTF" layoutX="133.0" layoutY="40.0" />
+      <Text layoutX="42.0" layoutY="106.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Quantity:" />
+      <TextField fx:id="quantityTF" layoutX="133.0" layoutY="89.0" />
+      <Text layoutX="312.0" layoutY="57.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Material Name:" />
+      <TextField fx:id="materialNameTF" layoutX="405.0" layoutY="39.0" />
+      <DatePicker fx:id="deliveryDateDP" layoutX="392.0" layoutY="89.0" promptText="Delivery Date" />
+      <Button layoutX="52.0" layoutY="177.0" mnemonicParsing="false" text="Issue Order" />
+      <Button layoutX="352.0" layoutY="177.0" mnemonicParsing="false" prefHeight="25.0" prefWidth="63.0" text="Back" />
+   </children>
+</AnchorPane>
