@@ -17,6 +17,10 @@ public class MaterialBatchViewController
 
     @javafx.fxml.FXML
     public void initialize() {
+        batchStatusCB.getItems().addAll(
+                "Accepted",
+                "Rejected"
+        );
     }
 
     @javafx.fxml.FXML

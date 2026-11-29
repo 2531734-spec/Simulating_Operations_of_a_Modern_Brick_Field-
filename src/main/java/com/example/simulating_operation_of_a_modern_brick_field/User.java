@@ -7,6 +7,14 @@ public class User {
     private String password;
     private String role;
 
+    public User(String name, int userId, String email, String password, String role) {
+        this.name = name;
+        this.userId = userId;
+        this.email = email;
+        this.password = password;
+        this.role = role;
+    }
+
     public int getUserId() {
         return userId;
     }
@@ -56,15 +64,6 @@ public class User {
                 ", role='" + role + '\'' +
                 '}';
     }
-
-    public User(int userId, String name, String email, String password, String role) {
-        this.userId = userId;
-        this.name = name;
-        this.email = email;
-        this.password = password;
-        this.role = role;
-    }
-
     public boolean verifyLogin(String email, String password, String role) {
 
         if (this.email.equals(email) &&
@@ -78,6 +77,9 @@ public class User {
             return false;
 
         }
-    }
 }
+
+
+}
+
 

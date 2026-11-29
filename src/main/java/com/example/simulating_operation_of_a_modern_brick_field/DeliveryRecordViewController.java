@@ -17,4 +17,8 @@ public class DeliveryRecordViewController
 
     @javafx.fxml.FXML
     public void initialize() {
+        deliveryStatusCB.getItems().addAll(
+                "Pending",
+                "Delivered"
+        );
     }}

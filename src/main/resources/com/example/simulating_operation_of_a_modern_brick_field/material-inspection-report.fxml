@@ -13,8 +13,7 @@
       <Text layoutX="38.0" layoutY="55.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Report ID:" />
       <TextField fx:id="reportIdTF" layoutX="117.0" layoutY="38.0" />
       <DatePicker fx:id="reportDateDP" layoutX="111.0" layoutY="109.0" promptText="Report Date" />
-      <ComboBox layoutX="111.0" layoutY="174.0" onAction="#reportTypeCB" prefWidth="150.0" promptText="Report Type" />
-      <Button layoutX="95.0" layoutY="255.0" mnemonicParsing="false" onAction="#generateReportOA" text="Generate Report" />
+       <ComboBox fx:id="reportTypeCB" layoutX="111.0" layoutY="174.0" prefWidth="150.0" promptText="Report Type" />      <Button layoutX="95.0" layoutY="255.0" mnemonicParsing="false" onAction="#generateReportOA" text="Generate Report" />
       <Button layoutX="459.0" layoutY="255.0" mnemonicParsing="false" onAction="#backOA" text="Back" />
    </children>
 </AnchorPane>

@@ -17,6 +17,12 @@ public class FinishedBrickInspectionViewController
 
     @javafx.fxml.FXML
     public void initialize() {
+        brickGradeCB.getItems().addAll(
+                "Grade A",
+                "Grade B",
+                "Grade C"
+        );
+
     }
 
     @javafx.fxml.FXML

@@ -18,6 +18,12 @@ public class QuotationViewController
 
     @javafx.fxml.FXML
     public void initialize() {
+
+        supplierCB.getItems().addAll(
+                "ABC Suppliers",
+                "XYZ Suppliers",
+                "Modern Brick Materials"
+        );
     }
 
     @javafx.fxml.FXML
@@ -26,5 +32,7 @@ public class QuotationViewController
 
     @javafx.fxml.FXML
     public void backOA(ActionEvent actionEvent) {
+
     }
+
 }

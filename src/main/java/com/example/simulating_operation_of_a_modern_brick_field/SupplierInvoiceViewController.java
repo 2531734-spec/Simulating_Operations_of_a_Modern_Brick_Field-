@@ -18,6 +18,11 @@ public class SupplierInvoiceViewController
 
     @javafx.fxml.FXML
     public void initialize() {
+        paymentMethodCB.getItems().addAll(
+                "Cash",
+                "Bank Transfer",
+                "Cheque"
+        );
     }
 
     @javafx.fxml.FXML
