@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Text?>
+
+
+<AnchorPane prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.simulating_operation_of_a_modern_brick_field.MaterialBatchViewController">
+   <children>
+      <Text layoutX="28.0" layoutY="62.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Batch ID:" />
+      <Text layoutX="317.0" layoutY="62.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Material Type:" />
+      <Text layoutX="25.0" layoutY="125.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Received Quantity:" />
+      <TextField fx:id="batchIdTF" layoutX="86.0" layoutY="45.0" />
+      <TextField fx:id="materialTypeTF" layoutX="404.0" layoutY="45.0" />
+      <TextField fx:id="receivedQuantityTF" layoutX="141.0" layoutY="107.0" />
+      <ComboBox fx:id="batchStatusCB" layoutX="354.0" layoutY="107.0" prefWidth="150.0" promptText="Batch Status" />
+      <Button layoutX="28.0" layoutY="187.0" mnemonicParsing="false" onAction="#updateBatchStatusOA" text="Update Batch Status" />
+      <Button layoutX="291.0" layoutY="188.0" mnemonicParsing="false" onAction="#backOA" prefHeight="25.0" prefWidth="66.0" text="Back" />
+   </children>
+</AnchorPane>
