@@ -39,4 +39,5 @@ public class PurchaseOfficerViewController
     @javafx.fxml.FXML
     public void purchaseReportOA(ActionEvent actionEvent) {
     }
+
 }

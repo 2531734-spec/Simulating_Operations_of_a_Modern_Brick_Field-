@@ -14,10 +14,16 @@ public class QuotationViewController
     @javafx.fxml.FXML
     private DatePicker validityDateDP;
     @javafx.fxml.FXML
-    private ComboBox supplierCB;
+    private ComboBox<String> supplierCB;
 
     @javafx.fxml.FXML
     public void initialize() {
+
+        supplierCB.getItems().addAll(
+                "ABC Suppliers",
+                "XYZ Suppliers",
+                "Modern Brick Materials"
+        );
     }
 
     @javafx.fxml.FXML
@@ -26,5 +32,7 @@ public class QuotationViewController
 
     @javafx.fxml.FXML
     public void backOA(ActionEvent actionEvent) {
+
     }
+
 }

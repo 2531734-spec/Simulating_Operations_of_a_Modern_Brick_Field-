@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.DatePicker?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Text?>
+
+
+<AnchorPane prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.simulating_operation_of_a_modern_brick_field.RejectionReportViewController">
+   <children>
+      <Text layoutX="28.0" layoutY="64.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Report ID:" />
+      <TextField fx:id="reportIdTF" layoutX="94.0" layoutY="47.0" />
+      <Text layoutX="277.0" layoutY="64.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Rejection Reason:" />
+      <TextField fx:id="rejectionReasonTF" layoutX="388.0" layoutY="47.0" />
+      <DatePicker fx:id="reportDateDP" layoutX="75.0" layoutY="111.0" promptText="Report Date" />
+      <Button layoutX="336.0" layoutY="111.0" mnemonicParsing="false" onAction="#submitReportOA" prefHeight="38.0" prefWidth="183.0" text="Submit Report" />
+      <Button layoutX="68.0" layoutY="200.0" mnemonicParsing="false" onAction="#backOA" prefHeight="25.0" prefWidth="71.0" text="Back" />
+   </children>
+</AnchorPane>
