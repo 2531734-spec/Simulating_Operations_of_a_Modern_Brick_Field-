@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox xmlns="http://javafx.com/javafx"
+      xmlns:fx="http://javafx.com/fxml"
+      fx:controller="com.example.simulating_operations_of_a_modern_brick_field.controller.DeliveryScheduleController"
+      alignment="CENTER"
+      spacing="12">
+
+    <padding>
+        <Insets top="20" right="20" bottom="20" left="20"/>
+    </padding>
+
+    <Label text="DELIVERY MAN PANEL"
+           style="-fx-font-size: 22px; -fx-font-weight: bold;"/>
+
+    <Label fx:id="messageLabel" text="Delivery Management"/>
+
+    <TableView fx:id="deliveryTable" prefHeight="180">
+        <columns>
+            <TableColumn fx:id="orderColumn" text="Order No." prefWidth="100"/>
+            <TableColumn fx:id="customerColumn" text="Customer" prefWidth="110"/>
+            <TableColumn fx:id="addressColumn" text="Address" prefWidth="150"/>
+            <TableColumn fx:id="dateColumn" text="Date" prefWidth="100"/>
+            <TableColumn fx:id="statusColumn" text="Status" prefWidth="100"/>
+        </columns>
+    </TableView>
+
+    <Button text="View Assigned Schedule" onAction="#showSchedule"/>
+    <Button text="Confirm Vehicle Readiness" onAction="#vehicleReadiness"/>
+    <TextField fx:id="vehicleField" promptText="Vehicle status (Ready / Not Ready)"/>
+
+    <Button text="Confirm Dispatch Documents" onAction="#dispatchDocuments"/>
+    <TextField fx:id="documentField" promptText="Documents (Available / Missing)"/>
+
+    <Label text="Brick Loading"/>
+    <TextField fx:id="requiredField" promptText="Required quantity"/>
+    <TextField fx:id="loadedField" promptText="Loaded quantity"/>
+    <Button text="Confirm Brick Loading" onAction="#brickLoading"/>
+
+    <Label text="Delivery Progress"/>
+    <TextField fx:id="progressField" promptText="Enter delivery progress"/>
+    <Button text="Update Progress" onAction="#deliveryProgress"/>
+
+    <Label text="Customer Delivery"/>
+    <TextField fx:id="dispatchedField" promptText="Dispatched quantity"/>
+    <TextField fx:id="deliveredField" promptText="Delivered quantity"/>
+    <Button text="Confirm Customer Delivery" onAction="#customerDelivery"/>
+
+    <Label text="Delivery Exception"/>
+    <TextField fx:id="reasonField" promptText="Exception reason"/>
+    <TextField fx:id="returnedField" promptText="Returned quantity"/>
+    <Button text="Record Exception" onAction="#deliveryException"/>
+
+    <Button text="View Delivery History" onAction="#deliveryHistory"/>
+
+</VBox>

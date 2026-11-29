@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox xmlns="http://javafx.com/javafx"
+      xmlns:fx="http://javafx.com/fxml"
+      fx:controller="com.example.simulating_operations_of_a_modern_brick_field.controller.SecurityController"
+      alignment="CENTER"
+      spacing="10">
+
+    <padding>
+        <Insets top="20" right="20" bottom="20" left="20"/>
+    </padding>
+
+    <Label text="SECURITY OFFICER PANEL"
+           style="-fx-font-size: 22px; -fx-font-weight: bold;"/>
+
+    <Label fx:id="messageLabel"
+           text="Enter information to record security activities."/>
+
+    <TextField fx:id="subjectField"
+               promptText="Enter name, vehicle number or area"
+               maxWidth="350"/>
+
+    <TextField fx:id="detailsField"
+               promptText="Enter details, purpose or status"
+               maxWidth="350"/>
+
+    <Label text="Security Activities"
+           style="-fx-font-size: 16px; -fx-font-weight: bold;"/>
+
+    <GridPane hgap="8" vgap="8" alignment="CENTER">
+        <Button text="1. Personnel Entry / Exit"
+                onAction="#personnelEntryExit"
+                GridPane.rowIndex="0" GridPane.columnIndex="0"/>
+
+        <Button text="2. Vehicle Entry / Exit"
+                onAction="#vehicleEntryExit"
+                GridPane.rowIndex="0" GridPane.columnIndex="1"/>
+
+        <Button text="3. Verify Visitor"
+                onAction="#verifyVisitor"
+                GridPane.rowIndex="1" GridPane.columnIndex="0"/>
+
+        <Button text="4. Verify Delivery Vehicle"
+                onAction="#verifyDeliveryVehicle"
+                GridPane.rowIndex="1" GridPane.columnIndex="1"/>
+
+        <Button text="5. Monitor Restricted Area"
+                onAction="#monitorRestrictedArea"
+                GridPane.rowIndex="2" GridPane.columnIndex="0"/>
+
+        <Button text="6. Record Security Incident"
+                onAction="#recordIncident"
+                GridPane.rowIndex="2" GridPane.columnIndex="1"/>
+
+        <Button text="7. Emergency Site Access"
+                onAction="#emergencyAccess"
+                GridPane.rowIndex="3" GridPane.columnIndex="0"/>
+
+        <Button text="8. View Security Reports"
+                onAction="#showReports"
+                GridPane.rowIndex="3" GridPane.columnIndex="1"/>
+    </GridPane>
+
+    <Label text="Security Activity Records"
+           style="-fx-font-size: 16px; -fx-font-weight: bold;"/>
+
+    <TableView fx:id="securityTable" prefHeight="230" prefWidth="650">
+        <columns>
+            <TableColumn fx:id="goalColumn"
+                         text="Goal"
+                         prefWidth="150"/>
+
+            <TableColumn fx:id="subjectColumn"
+                         text="Name / Subject"
+                         prefWidth="150"/>
+
+            <TableColumn fx:id="detailsColumn"
+                         text="Details"
+                         prefWidth="220"/>
+
+            <TableColumn fx:id="statusColumn"
+                         text="Status"
+                         prefWidth="120"/>
+        </columns>
+    </TableView>
+
+</VBox>

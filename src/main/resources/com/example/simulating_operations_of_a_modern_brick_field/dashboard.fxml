@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.layout.VBox?>
+
+<VBox xmlns="http://javafx.com/javafx"
+      xmlns:fx="http://javafx.com/fxml"
+      fx:controller="com.example.simulating_operations_of_a_modern_brick_field.controller.DashboardController"
+      alignment="CENTER"
+      spacing="15">
+
+    <padding>
+        <Insets top="25" right="25" bottom="25" left="25"/>
+    </padding>
+
+    <Label text="MODERN BRICK FIELD"
+           style="-fx-font-size: 26px; -fx-font-weight: bold;"/>
+
+    <Label fx:id="welcomeLabel"
+           text="Welcome"
+           style="-fx-font-size: 20px;"/>
+
+    <Label fx:id="roleLabel"
+           text="Role"
+           style="-fx-font-size: 16px;"/>
+
+    <VBox fx:id="deliveryMenu"
+          alignment="CENTER"
+          spacing="10"
+          visible="false"
+          managed="false">
+
+        <Label text="DELIVERY MAN MENU"
+               style="-fx-font-size: 20px; -fx-font-weight: bold;"/>
+
+        <Button text="1. View Assigned Delivery Schedule"
+                onAction="#openDeliverySchedule"/>
+        <Button text="2. Vehicle Readiness"/>
+        <Button text="3. Dispatch Documents"/>
+        <Button text="4. Confirm Brick Loading"/>
+        <Button text="5. Update Delivery Progress"/>
+        <Button text="6. Confirm Customer Delivery"/>
+        <Button text="7. Record Delivery Exceptions"/>
+        <Button text="8. View Delivery History"/>
+
+    </VBox>
+
+    <VBox fx:id="securityMenu"
+          alignment="CENTER"
+          spacing="10"
+          visible="false"
+          managed="false">
+
+        <Label text="SECURITY OFFICER MENU"
+               style="-fx-font-size: 20px; -fx-font-weight: bold;"/>
+
+
+        <Button text="Open Security Officer Panel - Goals 1 to 8"
+                onAction="#openSecurityPanel"/>
+
+    </VBox>
+
+</VBox>

@@ -1,4 +1,3 @@
-
 package com.example.simulating_operations_of_a_modern_brick_field.model;
 
 public class User {
@@ -9,6 +8,11 @@ public class User {
     private String password;
     private String role;
 
+    // No-argument constructor
+    public User() {
+    }
+
+    // Parameterized constructor
     public User(int userId, String name, String username,
                 String password, String role) {
         this.userId = userId;
