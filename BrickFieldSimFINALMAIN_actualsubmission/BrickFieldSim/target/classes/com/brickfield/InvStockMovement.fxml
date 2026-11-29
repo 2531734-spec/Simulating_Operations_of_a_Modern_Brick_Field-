@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<AnchorPane prefHeight="620.0" prefWidth="1000.0" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.brickfield.InvStockMovementController">
+   <children>
+      <Label layoutX="14.0" layoutY="24.0" text="Item" />
+      <ComboBox fx:id="cbItem" layoutX="130.0" layoutY="20.0" prefWidth="190.0" />
+      <Label layoutX="420.0" layoutY="24.0" text="Type" />
+      <ComboBox fx:id="cbType" layoutX="540.0" layoutY="20.0" prefWidth="190.0" />
+      <Label layoutX="14.0" layoutY="64.0" text="Quantity" />
+      <TextField fx:id="tfQuantity" layoutX="130.0" layoutY="60.0" prefWidth="190.0" />
+      <Label layoutX="420.0" layoutY="64.0" text="Date" />
+      <DatePicker fx:id="dpDate" layoutX="540.0" layoutY="60.0" prefWidth="190.0" />
+      <Label layoutX="14.0" layoutY="104.0" text="Reason" />
+      <TextField fx:id="tfReason" layoutX="130.0" layoutY="100.0" prefWidth="190.0" />
+      <Button layoutX="130.0" layoutY="150.0" mnemonicParsing="false" onAction="#handleSubmit" text="Submit Movement" />
+      <Button layoutX="270.0" layoutY="150.0" mnemonicParsing="false" onAction="#handleBack" text="Back to Dashboard" />
+      <TableView fx:id="tblMovements" layoutX="20.0" layoutY="200.0" prefHeight="400.0" prefWidth="960.0">
+         <columns>
+            <TableColumn fx:id="colDate" prefWidth="150.0" text="Date" />
+            <TableColumn fx:id="colItem" prefWidth="250.0" text="Item" />
+            <TableColumn fx:id="colType" prefWidth="180.0" text="Type" />
+            <TableColumn fx:id="colQuantity" prefWidth="150.0" text="Quantity" />
+            <TableColumn fx:id="colReason" prefWidth="230.0" text="Reason" />
+         </columns>
+      </TableView>
+   </children>
+</AnchorPane>

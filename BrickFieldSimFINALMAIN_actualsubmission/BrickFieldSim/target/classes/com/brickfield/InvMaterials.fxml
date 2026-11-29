@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<AnchorPane prefHeight="590.0" prefWidth="1000.0" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.brickfield.InvMaterialsController">
+   <children>
+      <Label layoutX="14.0" layoutY="24.0" text="Material" />
+      <TextField fx:id="tfName" layoutX="130.0" layoutY="20.0" prefWidth="190.0" />
+      <Label layoutX="420.0" layoutY="24.0" text="Category" />
+      <TextField fx:id="tfCategory" layoutX="540.0" layoutY="20.0" prefWidth="190.0" />
+      <Label layoutX="14.0" layoutY="64.0" text="Quantity" />
+      <TextField fx:id="tfQuantity" layoutX="130.0" layoutY="60.0" prefWidth="190.0" />
+      <Label layoutX="420.0" layoutY="64.0" text="Unit" />
+      <TextField fx:id="tfUnit" layoutX="540.0" layoutY="60.0" prefWidth="190.0" />
+      <Button layoutX="130.0" layoutY="110.0" mnemonicParsing="false" onAction="#handleAdd" text="Add Material" />
+      <Button layoutX="240.0" layoutY="110.0" mnemonicParsing="false" onAction="#handleUpdate" text="Update Selected" />
+      <Button layoutX="365.0" layoutY="110.0" mnemonicParsing="false" onAction="#handleDelete" text="Delete Selected" />
+      <Button layoutX="485.0" layoutY="110.0" mnemonicParsing="false" onAction="#handleClear" text="Clear Fields" />
+      <Button layoutX="590.0" layoutY="110.0" mnemonicParsing="false" onAction="#handleBack" text="Back to Dashboard" />
+      <TableView fx:id="tblMaterials" layoutX="20.0" layoutY="160.0" prefHeight="400.0" prefWidth="960.0">
+         <columns>
+            <TableColumn fx:id="colName" prefWidth="240.0" text="Material" />
+            <TableColumn fx:id="colCategory" prefWidth="240.0" text="Category" />
+            <TableColumn fx:id="colQuantity" prefWidth="240.0" text="Quantity" />
+            <TableColumn fx:id="colUnit" prefWidth="240.0" text="Unit" />
+         </columns>
+      </TableView>
+   </children>
+</AnchorPane>
