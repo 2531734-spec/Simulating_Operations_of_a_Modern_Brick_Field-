@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Text?>
+
+
+<AnchorPane prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.simulating_operation_of_a_modern_brick_field.FinishedBrickInspectionViewController">
+   <children>
+      <Text layoutX="18.0" layoutY="46.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Inspection ID:" />
+      <TextField fx:id="inspectionIdTF" layoutX="97.0" layoutY="29.0" />
+      <Text layoutX="270.0" layoutY="46.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Sample Size:" />
+      <TextField fx:id="sampleSizeTF" layoutX="345.0" layoutY="28.0" />
+      <Text layoutX="18.0" layoutY="116.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Defect Count:" />
+      <TextField fx:id="defectCountTF" layoutX="97.0" layoutY="99.0" />
+      <ComboBox fx:id="brickGradeCB" layoutX="334.0" layoutY="99.0" prefWidth="150.0" promptText="Brick Grade" />
+      <Button layoutX="28.0" layoutY="175.0" mnemonicParsing="false" onAction="#calculateDefectPercentageOA" text="Calculate Defect Percentage" />
+      <Button layoutX="270.0" layoutY="175.0" mnemonicParsing="false" onAction="#assignGradeOA" text="Assign Grade" />
+      <Button layoutX="432.0" layoutY="175.0" mnemonicParsing="false" onAction="#backOA" prefHeight="25.0" prefWidth="66.0" text="Back" />
+   </children>
+</AnchorPane>
